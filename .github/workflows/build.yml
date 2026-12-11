@@ -20,7 +20,7 @@ env:
   JAVA_VERSION: 25
   # Single wrangler pin for validation and deploy; kept current by the
   # Renovate customManager in .github/renovate.json.
-  WRANGLER_VERSION: "4.172.1"
+  WRANGLER_VERSION: "4.173.1"
 
 jobs:
   checks:
